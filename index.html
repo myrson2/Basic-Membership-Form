@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Membership System</title>
+</head>
+<body>
+    <main> 
+        <section class="membership-form">
+            <form action="">
+                <h1> Membership Form:]</h1>
+                <fieldset>
+                    <div class="container-field1">
+                        <div class="container name">
+                            <label for="name"> Name: </label>
+                            <input type="text" id="name" name="name">
+                        </div>
+                        <div class="container age">
+                            <label for="age"> Age: </label>
+                            <input type="number" name="age" id="age">
+                        </div>
+                        <div class="container email">
+                            <label for="email"> Email: </label>
+                            <input type="email" name="email" id="email">
+                        </div>
+                        
+                    </div>
+                    <div class="container membership-type">
+                        <label for="membership-type"> Membership Type: </label>
+                        <select name="membership-type" id="membership-type">
+                            <option value="basic"> Basic </option>
+                            <option value="premium"> Premium </option>
+                            <option value="VIP"> VIP </option>
+                        </select>
+                    </div>
+                    <div class="container description">
+                        <label for="description"> Why Join Us? </label> <br>
+                        <textarea cols="30" rows="10" name="description" id="description"></textarea>
+                    </div>
+
+                    <button type="button"> Submit </button>
+                </fieldset>
+            </form>
+        </section>
+    </main>
+
+    <script src="index.js"></script>
+</body>
+</html>

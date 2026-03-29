@@ -1,0 +1,74 @@
+@import url('https://fonts.googleapis.com/css2?family=Cherry+Bomb+One&display=swap');
+
+:root {
+    --font: "Cherry Bomb One", system-ui;
+    --main-color: #2469AA;
+}
+
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    display: grid;
+    place-items: center;
+    height: 100vh;
+    background-color: #F9FAFF;
+    font-family: var(--font);
+}
+
+main {
+   width: 50vw;
+   border-radius: 10px;
+   background-color: white;
+   box-shadow: 10px 8px 10px rgba(0, 0, 0, 0.2);
+}
+
+.membership-form {   
+    font-size: 36px;
+    width: 100%;
+    margin-top: 10px;
+}
+
+.membership-form h1 {
+    background-color: #2469AA;
+    font-size: 64px;
+    text-align: center;
+    color: white;
+    letter-spacing: 10px;
+    padding: 20px;
+    border-radius: 10px;
+    text-shadow: 0 4px 4px rgba(0, 0, 0, 0.2);
+}
+
+fieldset {
+    border: 0;
+    margin: 40px 3em;
+}
+
+input {
+    margin-top: 5px;
+    height: 3em;
+    width: 100%;
+    padding-left: 20px;
+    font-size: 1rem;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.membership-form .container {
+    display: flex;
+    align-items: center;
+}
+
+.container-field1 {
+    padding: 0;
+    display: grid;  
+    grid-template-columns: 2fr 1fr; 
+    column-gap: 1em;
+}
+
+.container-field1 .age {
+    justify-content: flex-start;
+}   
