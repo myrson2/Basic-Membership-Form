@@ -72,3 +72,20 @@ input {
 .container-field1 .age {
     justify-content: flex-start;
 }   
+
+button {
+    float: right;
+    font-family: var(--font);
+    font-size: .75em;
+    background-color: var(--main-color);
+    color: white;
+    border: 1px solid grey;
+    border-radius: 10px;
+    padding: 5px 20px;
+    letter-spacing: 3px;
+}
+
+button:hover {
+    filter: brightness(.80);
+    transition: .5s;
+}
